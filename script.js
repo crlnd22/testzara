@@ -7,7 +7,7 @@
 
 // Teszteléskor true.
 // Éles használatkor false.
-const TEST_MODE = false;
+const TEST_MODE = true;
 
 
 /* SZEMELYES UZENETEK */
